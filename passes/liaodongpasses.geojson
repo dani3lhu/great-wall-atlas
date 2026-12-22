@@ -4,7 +4,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇北关 Zhenbeiguan"
+                "name": "Zhenbeiguan",
+                "名称": "镇北关"
             },
             "geometry": {
                 "type": "Point",
@@ -17,7 +18,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "抚顺关 Fushunguan"
+                "name": "Fushunguan",
+                "名称": "抚顺关"
             },
             "geometry": {
                 "type": "Point",
@@ -30,7 +32,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "广顺关 Guangshunguan"
+                "name": "Guangshunguan",
+                "名称": "广顺关"
             },
             "geometry": {
                 "type": "Point",
@@ -43,7 +46,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "鸦鹘关 Yaguguan"
+                "name": "Yaguguan",
+                "名称": "鸦鹘关"
             },
             "geometry": {
                 "type": "Point",
@@ -56,7 +60,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "九连城 Jiuliancheng"
+                "name": "Jiuliancheng",
+                "名称": "九连城"
             },
             "geometry": {
                 "type": "Point",

@@ -4,7 +4,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "古强峪 Guqiangyu"
+                "name": "Guqiangyu",
+                "名称": "古强峪"
             },
             "geometry": {
                 "type": "Point",
@@ -17,7 +18,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "船舱峪 Chuancangyu"
+                "name": "Chuancangyu",
+                "名称": "船舱峪"
             },
             "geometry": {
                 "type": "Point",
@@ -30,7 +32,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "青山岭 Qingshanling"
+                "name": "Qingshanling",
+                "名称": "青山岭"
             },
             "geometry": {
                 "type": "Point",
@@ -43,7 +46,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "黄崖关 Huangyaguan"
+                "name": "Huangyaguan",
+                "名称": "黄崖关"
             },
             "geometry": {
                 "type": "Point",

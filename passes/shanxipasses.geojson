@@ -4,7 +4,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "马市口 Mashikou"
+                "name": "Mashikou",
+                "名称": "马市口"
             },
             "geometry": {
                 "type": "Point",
@@ -17,7 +18,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "西马市口 Ximashikou"
+                "name": "Ximashikou",
+                "名称": "西马市口"
             },
             "geometry": {
                 "type": "Point",
@@ -30,7 +32,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "新平堡 Xinpingbao"
+                "name": "Xinpingbao",
+                "名称": "新平堡"
             },
             "geometry": {
                 "type": "Point",
@@ -43,7 +46,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "平远堡 Pingyuanbao"
+                "name": "Pingyuanbao",
+                "名称": "平远堡"
             },
             "geometry": {
                 "type": "Point",
@@ -56,7 +60,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "保平堡 Baopingbao"
+                "name": "Baopingbao",
+                "名称": "保平堡"
             },
             "geometry": {
                 "type": "Point",
@@ -69,7 +74,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "桦门堡 Huamenbao"
+                "name": "Huamenbao",
+                "名称": "桦门堡"
             },
             "geometry": {
                 "type": "Point",
@@ -82,7 +88,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "瓦窑口堡 Wayaokoubao"
+                "name": "Wayaokoubao",
+                "名称": "瓦窑口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -95,7 +102,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "张仲口 Zhangzhongkou"
+                "name": "Zhangzhongkou",
+                "名称": "张仲口"
             },
             "geometry": {
                 "type": "Point",
@@ -108,7 +116,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "李二口 Li'erkou"
+                "name": "Li'erkou",
+                "名称": "李二口"
             },
             "geometry": {
                 "type": "Point",
@@ -121,7 +130,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "白羊口 Baiyangkou"
+                "name": "Baiyangkou",
+                "名称": "白羊口"
             },
             "geometry": {
                 "type": "Point",
@@ -134,7 +144,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇宁堡 Zhenningbao"
+                "name": "Zhenningbao",
+                "名称": "镇宁堡"
             },
             "geometry": {
                 "type": "Point",
@@ -147,7 +158,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "榆林口 Yulinkou"
+                "name": "Yulinkou",
+                "名称": "榆林口"
             },
             "geometry": {
                 "type": "Point",
@@ -160,7 +172,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "水磨口 Shuimokou"
+                "name": "Shuimokou",
+                "名称": "水磨口"
             },
             "geometry": {
                 "type": "Point",
@@ -173,7 +186,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇口堡 Zhenkoubao"
+                "name": "Zhenkoubao",
+                "名称": "镇口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -186,7 +200,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇门堡 Zhenmenbao"
+                "name": "Zhenmenbao",
+                "名称": "镇门堡"
             },
             "geometry": {
                 "type": "Point",
@@ -199,7 +214,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "守口堡 Shoukoubao"
+                "name": "Shoukoubao",
+                "名称": "守口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -212,7 +228,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇宏堡 Zhenhongbao"
+                "name": "Zhenhongbao",
+                "名称": "镇宏堡"
             },
             "geometry": {
                 "type": "Point",
@@ -225,7 +242,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇边堡 Zhenbianbao"
+                "name": "Zhenbianbao",
+                "名称": "镇边堡"
             },
             "geometry": {
                 "type": "Point",
@@ -238,7 +256,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇川口 Zhenchuankou"
+                "name": "Zhenchuankou",
+                "名称": "镇川口"
             },
             "geometry": {
                 "type": "Point",
@@ -251,7 +270,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇川堡 Zhenchuanbao"
+                "name": "Zhenchuanbao",
+                "名称": "镇川堡"
             },
             "geometry": {
                 "type": "Point",
@@ -264,7 +284,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "宏赐堡 Hongcibao"
+                "name": "Hongcibao",
+                "名称": "宏赐堡"
             },
             "geometry": {
                 "type": "Point",
@@ -277,7 +298,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇羌堡 Zhenqiangbao"
+                "name": "Zhenqiangbao",
+                "名称": "镇羌堡"
             },
             "geometry": {
                 "type": "Point",
@@ -290,7 +312,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "得胜关 Deshengguan"
+                "name": "Deshengguan",
+                "名称": "得胜关"
             },
             "geometry": {
                 "type": "Point",
@@ -303,7 +326,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "得胜堡 Deshengbao"
+                "name": "Deshengbao",
+                "名称": "得胜堡"
             },
             "geometry": {
                 "type": "Point",
@@ -316,7 +340,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "拒墙口 Jüqiangkou"
+                "name": "Jüqiangkou",
+                "名称": "拒墙口"
             },
             "geometry": {
                 "type": "Point",
@@ -329,7 +354,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "拒墙堡 Jüqiangbao"
+                "name": "Jüqiangbao",
+                "名称": "拒墙堡"
             },
             "geometry": {
                 "type": "Point",
@@ -342,7 +368,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "助马口 Zhumakou"
+                "name": "Zhumakou",
+                "名称": "助马口"
             },
             "geometry": {
                 "type": "Point",
@@ -355,7 +382,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "拒门堡 Jümenbao"
+                "name": "Jümenbao",
+                "名称": "拒门堡"
             },
             "geometry": {
                 "type": "Point",
@@ -368,7 +396,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大虎口 Dahukou"
+                "name": "Dahukou",
+                "名称": "大虎口"
             },
             "geometry": {
                 "type": "Point",
@@ -381,7 +410,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "助马堡 Zhumabao"
+                "name": "Zhumabao",
+                "名称": "助马堡"
             },
             "geometry": {
                 "type": "Point",
@@ -394,7 +424,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "白羊口 Baiyangkou"
+                "name": "Baiyangkou",
+                "名称": "白羊口"
             },
             "geometry": {
                 "type": "Point",
@@ -407,7 +438,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "保安堡 Bao'anbao"
+                "name": "Bao'anbao",
+                "名称": "保安堡"
             },
             "geometry": {
                 "type": "Point",
@@ -420,7 +452,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "灭虏堡 Mielubao"
+                "name": "Mielubao",
+                "名称": "灭虏堡"
             },
             "geometry": {
                 "type": "Point",
@@ -433,7 +466,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "破虏堡 Polubao"
+                "name": "Polubao",
+                "名称": "破虏堡"
             },
             "geometry": {
                 "type": "Point",
@@ -446,7 +480,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇河堡 Zhenhebao"
+                "name": "Zhenhebao",
+                "名称": "镇河堡"
             },
             "geometry": {
                 "type": "Point",
@@ -459,7 +494,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇虏堡 Zhenlubao"
+                "name": "Zhenlubao",
+                "名称": "镇虏堡"
             },
             "geometry": {
                 "type": "Point",
@@ -472,7 +508,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "威虏口 Weilukou"
+                "name": "Weilukou",
+                "名称": "威虏口"
             },
             "geometry": {
                 "type": "Point",
@@ -485,7 +522,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "威虏堡 Weilubao"
+                "name": "Weilubao",
+                "名称": "威虏堡"
             },
             "geometry": {
                 "type": "Point",
@@ -498,7 +536,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "镇宁口 Zhenningkou"
+                "name": "Zhenningkou",
+                "名称": "镇宁口"
             },
             "geometry": {
                 "type": "Point",
@@ -511,7 +550,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "宁虏堡 Ninglubao"
+                "name": "Ninglubao",
+                "名称": "宁虏堡"
             },
             "geometry": {
                 "type": "Point",
@@ -524,7 +564,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "破胡堡 Pohubao"
+                "name": "Pohubao",
+                "名称": "破胡堡"
             },
             "geometry": {
                 "type": "Point",
@@ -537,7 +578,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "残胡堡 Canhubao"
+                "name": "Canhubao",
+                "名称": "残胡堡"
             },
             "geometry": {
                 "type": "Point",
@@ -550,7 +592,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "杀虎(胡)口 Shahukou"
+                "name": "Shahukou",
+                "名称": "杀虎(胡)口"
             },
             "geometry": {
                 "type": "Point",
@@ -563,7 +606,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "杀虎(胡)口堡 Shahukoubao"
+                "name": "Shahukoubao",
+                "名称": "杀虎(胡)口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -576,7 +620,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "二分关 Erfenguan"
+                "name": "Erfenguan",
+                "名称": "二分关"
             },
             "geometry": {
                 "type": "Point",
@@ -589,7 +634,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "云石旧堡 Yunshijiubao"
+                "name": "Yunshijiubao",
+                "名称": "云石旧堡"
             },
             "geometry": {
                 "type": "Point",
@@ -602,7 +648,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "云石新堡 Yunshixinbao"
+                "name": "Yunshixinbao",
+                "名称": "云石新堡"
             },
             "geometry": {
                 "type": "Point",
@@ -615,7 +662,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "威胡堡 Weihubao"
+                "name": "Weihubao",
+                "名称": "威胡堡"
             },
             "geometry": {
                 "type": "Point",
@@ -628,7 +676,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大水口 Dashuikou"
+                "name": "Dashuikou",
+                "名称": "大水口"
             },
             "geometry": {
                 "type": "Point",
@@ -641,7 +690,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大水口堡 Dashuikoubao"
+                "name": "Dashuikoubao",
+                "名称": "大水口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -654,7 +704,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "败胡堡 Baihubao"
+                "name": "Baihubao",
+                "名称": "败胡堡"
             },
             "geometry": {
                 "type": "Point",
@@ -667,7 +718,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "迎恩堡 Ying'enbao"
+                "name": "Ying'enbao",
+                "名称": "迎恩堡"
             },
             "geometry": {
                 "type": "Point",
@@ -680,7 +732,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "阻胡堡 Zuhubao"
+                "name": "Zuhubao",
+                "名称": "阻胡堡"
             },
             "geometry": {
                 "type": "Point",
@@ -693,7 +746,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "灭胡堡 Miehubao"
+                "name": "Miehubao",
+                "名称": "灭胡堡"
             },
             "geometry": {
                 "type": "Point",
@@ -706,7 +760,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "将军会堡 Jiangjunhuibao"
+                "name": "Jiangjunhuibao",
+                "名称": "将军会堡"
             },
             "geometry": {
                 "type": "Point",
@@ -719,7 +774,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "五眼井堡 Wuyanjingbao"
+                "name": "Wuyanjingbao",
+                "名称": "五眼井堡"
             },
             "geometry": {
                 "type": "Point",
@@ -732,7 +788,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "柏杨岭旧堡 Baiyanglingjiubao"
+                "name": "Baiyanglingjiubao",
+                "名称": "柏杨岭旧堡"
             },
             "geometry": {
                 "type": "Point",
@@ -745,7 +802,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "翠花堡 Cuihuabao"
+                "name": "Cuihuabao",
+                "名称": "翠花堡"
             },
             "geometry": {
                 "type": "Point",
@@ -758,33 +816,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "败胡堡 Baihubao"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    112.03348875045776,
-                    39.806426117299345
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "迎恩堡 Ying'enbao"
-            },
-            "geometry": {
-                "type": "Point",
-                "coordinates": [
-                    112.02509880065918,
-                    39.785389270936086
-                ]
-            }
-        },
-        {
-            "type": "Feature",
-            "properties": {
-                "name": "柏杨岭新堡 Baiyanglingxinbao"
+                "name": "Baiyanglingxinbao",
+                "名称": "柏杨岭新堡"
             },
             "geometry": {
                 "type": "Point",
@@ -797,7 +830,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "好汉山堡 Haohanshanbao"
+                "name": "Haohanshanbao",
+                "名称": "好汉山堡"
             },
             "geometry": {
                 "type": "Point",
@@ -810,7 +844,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "红门口 Hongmenkou"
+                "name": "Hongmenkou",
+                "名称": "红门口"
             },
             "geometry": {
                 "type": "Point",
@@ -823,7 +858,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "水泉堡 Shuiquanbao"
+                "name": "Shuiquanbao",
+                "名称": "水泉堡"
             },
             "geometry": {
                 "type": "Point",
@@ -836,7 +872,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "寺焉堡 Siyanbao"
+                "name": "Siyanbao",
+                "名称": "寺焉堡"
             },
             "geometry": {
                 "type": "Point",
@@ -849,7 +886,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "草垛山堡 Caoduoshanbao"
+                "name": "Caoduoshanbao",
+                "名称": "草垛山堡"
             },
             "geometry": {
                 "type": "Point",
@@ -862,7 +900,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "滑石涧堡 Huashijianbao"
+                "name": "Huashijianbao",
+                "名称": "滑石涧堡"
             },
             "geometry": {
                 "type": "Point",
@@ -875,7 +914,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "老牛湾堡 Laoniuwanbao"
+                "name": "Laoniuwanbao",
+                "名称": "老牛湾堡"
             },
             "geometry": {
                 "type": "Point",
@@ -888,7 +928,8 @@
         {
             "type": "Feature",
             "properties": {
-              "name": "偏头关所 Piantouguansuo"
+              "name": "Piantouguansuo",
+              "名称": "偏头关所"
             },
             "geometry": {
               "type": "Point",
@@ -901,7 +942,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "桦林堡 Hualinbao"
+                "name": "Hualinbao",
+                "名称": "桦林堡"
             },
             "geometry": {
                 "type": "Point",
@@ -914,7 +956,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "楼子营 Louziying"
+                "name": "Louziying",
+                "名称": "楼子营"
             },
             "geometry": {
                 "type": "Point",
@@ -927,7 +970,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "鲁家堡 Lujiabao"
+                "name": "Lujiabao",
+                "名称": "鲁家堡"
             },
             "geometry": {
                 "type": "Point",
@@ -940,7 +984,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "河曲城 Hequcheng"
+                "name": "Hequcheng",
+                "名称": "河曲城"
             },
             "geometry": {
                 "type": "Point",
@@ -953,7 +998,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "唐家会堡 Tangjiahuibao"
+                "name": "Tangjiahuibao",
+                "名称": "唐家会堡"
             },
             "geometry": {
                 "type": "Point",
@@ -966,7 +1012,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "老营堡 Laoyingbao"
+                "name": "Laoyingbao",
+                "名称": "老营堡"
             },
             "geometry": {
                 "type": "Point",
@@ -979,7 +1026,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "利民堡 Liminbao"
+                "name": "Liminbao",
+                "名称": "利民堡"
             },
             "geometry": {
                 "type": "Point",
@@ -992,7 +1040,8 @@
         {
             "type": "Feature",
             "properties": {
-              "name": "宁武关 Ningwuguan"
+              "name": "Ningwuguan",
+              "名称": "宁武关"
             },
             "geometry": {
               "type": "Point",
@@ -1005,7 +1054,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大水口 Dashuikou"
+                "name": "Dashuikou",
+                "名称": "大水口"
             },
             "geometry": {
                 "type": "Point",
@@ -1018,7 +1068,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大水口堡 Dashuikoubao"
+                "name": "Dashuikoubao",
+                "名称": "大水口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -1031,7 +1082,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "阳方口 Yangfangkou"
+                "name": "Yangfangkou",
+                "名称": "阳方口"
             },
             "geometry": {
                 "type": "Point",
@@ -1044,7 +1096,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "阳方口堡 Yangfangkoubao"
+                "name": "Yangfangkoubao",
+                "名称": "阳方口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -1057,7 +1110,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "盘道梁堡 Pandaoliangbao"
+                "name": "Pandaoliangbao",
+                "名称": "盘道梁堡"
             },
             "geometry": {
                 "type": "Point",
@@ -1070,7 +1124,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大莲花口 Dalianhuakou"
+                "name": "Dalianhuakou",
+                "名称": "大莲花口"
             },
             "geometry": {
                 "type": "Point",
@@ -1083,7 +1138,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "白草口 Baicaokou"
+                "name": "Baicaokou",
+                "名称": "白草口"
             },
             "geometry": {
                 "type": "Point",
@@ -1096,7 +1152,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "旧广武城 Jiuguangwucheng"
+                "name": "Jiuguangwucheng",
+                "名称": "旧广武城"
             },
             "geometry": {
                 "type": "Point",
@@ -1109,7 +1166,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "新广武城 Xinguangwucheng"
+                "name": "Xinguangwucheng",
+                "名称": "新广武城"
             },
             "geometry": {
                 "type": "Point",
@@ -1122,7 +1180,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "雁门关 Yanmenguan"
+                "name": "Yanmenguan",
+                "名称": "雁门关"
             },
             "geometry": {
                 "type": "Point",
@@ -1135,7 +1194,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "水峪口 Shuiyukou"
+                "name": "Shuiyukou",
+                "名称": "水峪口"
             },
             "geometry": {
                 "type": "Point",
@@ -1148,7 +1208,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "南口 Nankou"
+                "name": "Nankou",
+                "名称": "南口"
             },
             "geometry": {
                 "type": "Point",
@@ -1161,7 +1222,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "胡峪口 Huyukou"
+                "name": "Huyukou",
+                "名称": "胡峪口"
             },
             "geometry": {
                 "type": "Point",
@@ -1174,7 +1236,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "马兰口 Malankou"
+                "name": "Malankou",
+                "名称": "马兰口"
             },
             "geometry": {
                 "type": "Point",
@@ -1187,7 +1250,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "茹越口 Ruyuekou"
+                "name": "Ruyuekou",
+                "名称": "茹越口"
             },
             "geometry": {
                 "type": "Point",
@@ -1200,7 +1264,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "小石口 Xiaoshikou"
+                "name": "Xiaoshikou",
+                "名称": "小石口"
             },
             "geometry": {
                 "type": "Point",
@@ -1213,7 +1278,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大石口 Dashikou"
+                "name": "Dashikou",
+                "名称": "大石口"
             },
             "geometry": {
                 "type": "Point",
@@ -1226,7 +1292,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "北楼口 Beiloukou"
+                "name": "Beiloukou",
+                "名称": "北楼口"
             },
             "geometry": {
                 "type": "Point",
@@ -1239,7 +1306,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "黄沙口 Huangshakou"
+                "name": "Huangshakou",
+                "名称": "黄沙口"
             },
             "geometry": {
                 "type": "Point",
@@ -1252,7 +1320,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "大峪口 Dayukou"
+                "name": "Dayukou",
+                "名称": "大峪口"
             },
             "geometry": {
                 "type": "Point",
@@ -1265,7 +1334,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "小峪口 Xiaoyukou"
+                "name": "Xiaoyukou",
+                "名称": "小峪口"
             },
             "geometry": {
                 "type": "Point",
@@ -1278,7 +1348,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "凌云口 Lingyunkou"
+                "name": "Lingyunkou",
+                "名称": "凌云口"
             },
             "geometry": {
                 "type": "Point",
@@ -1291,7 +1362,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "乱岭关 Luanlingguan"
+                "name": "Luanlingguan",
+                "名称": "乱岭关"
             },
             "geometry": {
                 "type": "Point",
@@ -1304,7 +1376,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "西河口 Xihekou"
+                "name": "Xihekou",
+                "名称": "西河口"
             },
             "geometry": {
                 "type": "Point",
@@ -1317,7 +1390,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "西河口堡 Xihekoubao"
+                "name": "Xihekoubao",
+                "名称": "西河口堡"
             },
             "geometry": {
                 "type": "Point",
@@ -1330,7 +1404,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "团城口 Tuanchengkou"
+                "name": "Tuanchengkou",
+                "名称": "团城口"
             },
             "geometry": {
                 "type": "Point",
@@ -1343,7 +1418,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "平型关 Pingxingguan"
+                "name": "Pingxingguan",
+                "名称": "平型关"
             },
             "geometry": {
                 "type": "Point",
@@ -1356,7 +1432,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "平型关堡 Pingxingguanbao"
+                "name": "Pingxingguanbao",
+                "名称": "平型关堡"
             },
             "geometry": {
                 "type": "Point",
@@ -1369,7 +1446,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "牛帮口 Niubangkou"
+                "name": "Niubangkou",
+                "名称": "牛帮口"
             },
             "geometry": {
                 "type": "Point",
@@ -1382,7 +1460,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "吴王口 Wuwangkou"
+                "name": "Wuwangkou",
+                "名称": "吴王口"
             },
             "geometry": {
                 "type": "Point",
@@ -1395,7 +1474,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "长城岭 Changchengling"
+                "name": "Changchengling",
+                "名称": "长城岭"
             },
             "geometry": {
                 "type": "Point",
@@ -1408,7 +1488,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "驴翘关 Lüqiaoguan"
+                "name": "Lüqiaoguan",
+                "名称": "驴翘关"
             },
             "geometry": {
                 "type": "Point",
@@ -1421,7 +1502,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "岸底关 Andiguan"
+                "name": "Andiguan",
+                "名称": "岸底关"
             },
             "geometry": {
                 "type": "Point",
@@ -1434,7 +1516,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "娘子关 Niangziguan"
+                "name": "Niangziguan",
+                "名称": "娘子关"
             },
             "geometry": {
                 "type": "Point",
@@ -1447,7 +1530,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "固关 Guguan"
+                "name": "Guguan",
+                "名称": "固关"
             },
             "geometry": {
                 "type": "Point",
@@ -1460,7 +1544,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "九龙关 Jiulongguan"
+                "name": "Jiulongguan",
+                "名称": "九龙关"
             },
             "geometry": {
                 "type": "Point",
@@ -1473,7 +1558,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "鹤度岭关 Hedulingguan"
+                "name": "Hedulingguan",
+                "名称": "鹤度岭关"
             },
             "geometry": {
                 "type": "Point",
@@ -1486,7 +1572,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "马岭关 Malingguan"
+                "name": "Malingguan",
+                "名称": "马岭关"
             },
             "geometry": {
                 "type": "Point",
@@ -1499,7 +1586,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "黄榆关 Huangyuguan"
+                "name": "Huangyuguan",
+                "名称": "黄榆关"
             },
             "geometry": {
                 "type": "Point",
@@ -1512,7 +1600,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "支锅岭口 Zhiguolingkou"
+                "name": "Zhiguolingkou",
+                "名称": "支锅岭口"
             },
             "geometry": {
                 "type": "Point",
@@ -1525,7 +1614,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "夫子岭口 Fuzilingkou"
+                "name": "Fuzilingkou",
+                "名称": "夫子岭口"
             },
             "geometry": {
                 "type": "Point",
@@ -1538,7 +1628,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "峻极关 Junjiguan"
+                "name": "Junjiguan",
+                "名称": "峻极关"
             },
             "geometry": {
                 "type": "Point",
@@ -1551,7 +1642,8 @@
         {
             "type": "Feature",
             "properties": {
-                "name": "黄泽关 Huangzeguan"
+                "name": "Huangzeguan",
+                "名称": "黄泽关"
             },
             "geometry": {
                 "type": "Point",
