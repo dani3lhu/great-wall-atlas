@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8">
-    <title>The Great Wall of China</title>
+    <title>Great Wall Atlas · 长城图志</title>
     <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no">
     <link href="https://api.mapbox.com/mapbox-gl-js/v2.7.0/mapbox-gl.css" rel="stylesheet">
     <script src="https://api.mapbox.com/mapbox-gl-js/v2.7.0/mapbox-gl.js"></script>
@@ -70,7 +70,7 @@
             });
             map.addSource('greatwall', {
                 type: 'geojson',
-                data: 'https://raw.githubusercontent.com/Adl3rAi/The-Great-Wall-of-China-geodata/main/direction/fulldirection.geojson'
+                data: 'https://raw.githubusercontent.com/dani3lhu/great-wall-atlas/main/direction/fulldirection.geojson'
             });
             map.addLayer({
                 'id': 'greatwall',
@@ -87,7 +87,7 @@
             });
             map.addSource('greatwallpass', {
                 type: 'geojson',
-                data: 'https://raw.githubusercontent.com/Adl3rAi/The-Great-Wall-of-China-geodata/main/passes/fullpasses.geojson'
+                data: 'https://raw.githubusercontent.com/dani3lhu/great-wall-atlas/main/passes/fullpasses.geojson'
             });
             map.addLayer({
                 'id': 'pass',
